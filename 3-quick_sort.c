@@ -1,7 +1,8 @@
 #include "sort.h"
 
 /**
- * swap_ints - swaps two integers and prints the array
+ * swap_ints - swaps two integers and prints the array, only if the two
+ * values differ
  * @array: the array being sorted
  * @size: size of the whole array
  * @a: index of the first integer
@@ -11,7 +12,7 @@ static void swap_ints(int *array, size_t size, int a, int b)
 {
 	int tmp;
 
-	if (a == b)
+	if (a == b || array[a] == array[b])
 		return;
 	tmp = array[a];
 	array[a] = array[b];
